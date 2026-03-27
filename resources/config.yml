@@ -1,0 +1,13 @@
+# Puedes usar {name} para el nombre del jugador y {pais} para el país detectado
+
+# Mensaje de entrada
+entrada: "§8(§a+§8) §fEl jugador§a {name} §fse conectó desde §a{pais}"
+
+# Mensaje de salida
+salida: "§8(§c-§8) §fEl jugador§c {name}§f se desconectó desde §c{pais}"
+
+# 
+# 1 = Chat
+# 2 = Popup
+# 3 = Tip
+tipo_mensajes: 1
